@@ -1,6 +1,8 @@
 # Social-Media-Osint
 A collection of the most useful tools for social media osint.
 
+Find more OSINT tools in the free directory at [osinttools.io](https://osinttools.io).
+
 # An updated version of this repo is availiable on @OSINTAmbition , click below.
 https://github.com/osintambition/Social-Media-OSINT-Tools-Collection
 
