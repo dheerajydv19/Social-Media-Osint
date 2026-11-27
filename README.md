@@ -224,6 +224,8 @@ You can contact us any time on any of our social media platforms for any kind of
 
 Official Mail - dheerajyadavmandlana@gmail.com
 
+Blog - [https://osintblogs.com](https://osintblogs.com) — free OSINT guides and investigation tutorials
+
 GitHub - [https://github.com/dheerajydv19](https://github.com/dheerajydv19)
 
 Twitter - [https://twitter.com/dheerajydv19](https://twitter.com/dheerajydv19)
