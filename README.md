@@ -1,7 +1,11 @@
 # Social-Media-Osint
 A collection of the most useful tools for social media osint.
 
-Find more OSINT tools in the free directory at [osinttools.io](https://osinttools.io).
+## Featured projects
+
+- **[OSINTVerse](https://osintverse.com)**: building the OSINT company for investigators, starting with [SearchIn](https://osintverse.com/searchin/), a pay-as-you-go investigation platform.
+- **[OSINT Tools](https://osinttools.io)**: a free directory of 1,500+ human-reviewed OSINT tools you can browse by the lead you hold.
+- **[OSINT Blogs](https://osintblogs.com)**: hands-on OSINT guides and investigation walkthroughs written by practitioners.
 
 # An updated version of this repo is availiable on @OSINTAmbition , click below.
 https://github.com/osintambition/Social-Media-OSINT-Tools-Collection
